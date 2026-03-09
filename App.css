@@ -1,0 +1,99 @@
+/* General page styling */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f0f2f5; /* Slightly darker background to make the app pop */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  display: flex;
+  justify-content: center;
+}
+
+/* Main container adjusted for 80% width */
+.container {
+  width: 300px; /* Takes up 80% of the screen width */
+  min-width: 1000px; /* Prevents it from getting TOO wide on giant monitors */
+  min-height: 80vh; /* Takes up 80% of the screen height */
+  margin: 40px auto;
+  padding: 40px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  box-sizing: border-box;
+}
+
+/* App Title */
+h1 {
+  font-size: 3rem; /* Bigger title */
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+/* Navigation Links */
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 40px; /* More space between links */
+  margin-bottom: 40px;
+  font-size: 1.2rem;
+}
+
+/* Section Header */
+h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #444;
+}
+
+/* The Form Layout */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%; /* Form stretches to fill the 80% container */
+}
+
+/* Input and Textarea styling */
+input[type="text"],
+textarea {
+  padding: 20px;
+  border: 2px solid #e1e4e8;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  width: 100%;
+  box-sizing: border-box;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #007bff;
+}
+
+textarea {
+  min-height: 300px; /* Much larger writing area */
+  resize: vertical;
+}
+
+/* Save Button */
+button {
+  padding: 18px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  width: 100%; /* Button stretches to match input width */
+  transition: background-color 0.3s, transform 0.1s;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+button:active {
+  transform: scale(0.98);
+}
